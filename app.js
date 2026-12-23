@@ -33,7 +33,7 @@ const PENGATURAN = {
   // Warna tiap kategori. Kategori yang tidak terdaftar memakai warnaLain.
   warnaKategori: {
     'Kabupaten': '#02d2d9',
-    'Kota': '##926cd4',
+    'Kota': '#926cd4',
     'Badan air': '#666666'
   },
   warnaLain: '#444444'
